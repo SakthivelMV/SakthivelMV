@@ -46,9 +46,9 @@ Local-first multi-agent AI assistant — 1,000+ pages ingested, 45% relevance im
 
 ## 📌 Currently
 
-- Working on AI-powered enterprise systems at Wood India
-- Studying JavaScript fundamentals (deepening core knowledge)
-- Targeting Engineering Manager & Senior Dev roles
+- Owning end-to-end delivery of Agentic RAG and real-time enterprise systems at Wood India — serving Aramco, ADNOC, and Wood Plc globally
+- Closing knowledge gaps in full-stack architecture and runtime internals to make sharper architectural and code review decisions
+- Transitioning from individual contributor to Engineering Manager — CSM certified, MBA qualified, and actively leading sprint delivery as Scrum Contributor
 
 ---
 
